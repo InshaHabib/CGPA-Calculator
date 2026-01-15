@@ -3,7 +3,7 @@
 A simple CGPA Calculator that helps students calculate their CGPA quickly and accurately.
 
 ## Live Demo
-
+https://cgpa-calculator-web.netlify.app
 
 ## Features
 
